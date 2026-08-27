@@ -1,18 +1,12 @@
-# Lovable Prototype · Juno
-
-> Module 1 · Prompting. The clickable Lovable prototype that brings the system prompt to life.
+# Prototype · Juno
 
 ## Prototype link
 
-_The public Lovable share URL._
-
-_____
+Role names a specific persona and their expertise (years, domain) Task starts with a verb and ties to RocketShip's actual bottleneck At least 3 constraints, including a "do not" rule Format describes columns, components, AND interaction (a button, a state) Combined prompt is between 80 and 350 words
 
 ## What it demonstrates
 
 _The one flow this prototype proves._
-
-_____
 
 ## Debrief
 
